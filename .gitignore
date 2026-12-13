@@ -73,3 +73,7 @@ crashlytics-build.properties
 
 # Local tool settings
 .claude/
+
+# Convai API key (add your own in Unity: Convai > Convai Setup)
+/Assets/Resources/ConvaiAPIKey.asset
+/Assets/Resources/ConvaiAPIKey.asset.meta
